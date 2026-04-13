@@ -1,0 +1,8 @@
+<suite name="Sanity Test Suit">
+	<test name="Release 2026 Sanity Testing">
+		<classes>
+			<class name="com.AllTests.EbayHome_Sanity"/>
+			<class name="com.AllTests.Ebay_Advance_Search_Sanity"/>
+		</classes>
+	</test>
+</suite>

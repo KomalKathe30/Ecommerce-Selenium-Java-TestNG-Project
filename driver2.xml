@@ -1,0 +1,18 @@
+<suite name="Include_Exclude_Tests_Suite"> 
+<test name="New Sanity tests-Performance"> 
+	<classes>
+			<class name="com.AllTests.EbayHome_Sanity"> 
+			<methods>
+					<include name="empty_search_test_HardAssert"/>
+					
+				</methods>
+			</class>
+			<class name="com.AllTests.Ebay_Advance_Search_Sanity">
+			<methods>
+					<exclude name="advanced_search_test"/>
+					
+				</methods>
+			</class>
+		</classes>
+	</test>
+</suite>

@@ -1,0 +1,13 @@
+<suite name="Suite to test sequence of annotations">
+<test name="multiple tests for Demo">
+<classes>
+<class name = "com.AllTests.Demo_Tests"/>
+</classes>
+</test>
+
+<test name = "Sanity Test">
+<classes>
+<class name = "com.AllTests.Ebay_Advance_Search_Sanity"/>
+</classes>
+</test>
+</suite>
