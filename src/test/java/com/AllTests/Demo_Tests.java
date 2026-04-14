@@ -53,22 +53,22 @@ public class Demo_Tests {
 
 	@Test
 	public void test1() {
-		System.out.println("Executed Test1");
+		System.out.println("Executed Test01");
 	}
 
 	@Test
 	public void test2() {
-		System.out.println("Executed Test2");
+		System.out.println("Executed Test02");
 	}
 
 	@Test
 	public void test3() {
-		System.out.println("Executed Test3");
+		System.out.println("Executed Test03");
 	}
 
 	@Test
 	public void test4() {
-		System.out.println("Executed Test4");
+		System.out.println("Executed Test04");
 	}
 
 }
